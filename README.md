@@ -14,3 +14,8 @@ you create a branch, make your changes, and open a PR so others can review befor
 3. Make your changes
 4. Open a pull request
 5. Get it reviewed and merged
+
+## Resources
+
+- [GitHub Docs: About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+- [GitHub Docs: Creating a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
